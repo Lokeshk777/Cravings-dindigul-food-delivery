@@ -1,0 +1,15 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'>
+  <defs><radialGradient id='kadai' cx='50%' cy='50%' r='50%'><stop offset='0%' stop-color='#331505'/><stop offset='100%' stop-color='#100702'/></radialGradient></defs>
+  <rect width='400' height='250' fill='#140804'/>
+  <circle cx='200' cy='130' r='115' fill='url(#kadai)' stroke='#5C2408' stroke-width='6'/>
+  <!-- Curled roasted boti pieces -->
+  <path d='M140 120 C135 100, 160 90, 175 105 C185 115, 170 135, 155 130 Z' fill='#57220A' stroke='#7A3210' stroke-width='2'/>
+  <path d='M180 100 C185 80, 215 85, 220 105 C225 120, 205 130, 195 120 Z' fill='#471804' stroke='#692608' stroke-width='2'/>
+  <path d='M215 115 C230 95, 255 110, 250 130 C245 145, 225 145, 220 130 Z' fill='#5C250A' stroke='#823610' stroke-width='2'/>
+  <path d='M150 140 C145 125, 175 120, 185 140 C190 155, 165 165, 155 155 Z' fill='#3D1302' stroke='#5E2005' stroke-width='2'/>
+  <path d='M190 135 C200 125, 225 130, 225 150 C220 165, 195 165, 190 150 Z' fill='#521F07' stroke='#78300D' stroke-width='2'/>
+  <!-- Curry leaves and roasted spices -->
+  <path d='M160 110 Q175 108 172 120 Q160 120 160 110 Z' fill='#15803D'/>
+  <path d='M210 135 Q225 130 220 145 Q208 145 210 135 Z' fill='#16A34A'/>
+  <circle cx='180' cy='115' r='2' fill='#DC2626'/><circle cx='235' cy='125' r='2' fill='#EF4444'/><circle cx='170' cy='150' r='1.5' fill='#000000'/>
+</svg>

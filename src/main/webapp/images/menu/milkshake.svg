@@ -1,0 +1,14 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'>
+  <rect width='400' height='250' fill='#1C1917'/>
+  <!-- Glass Jar -->
+  <path d='M160 85 L165 210 C165 220, 235 220, 235 210 L240 85 Z' fill='#FEF3C7' stroke='#E7E5E4' stroke-width='4'/>
+  <!-- Chocolate/strawberry shake layers -->
+  <path d='M163 120 L165 210 C165 218, 235 218, 235 210 L237 120 Z' fill='#78350F'/>
+  <path d='M161 95 L163 120 L237 120 L239 95 Z' fill='#FBCFE8'/>
+  <!-- Whipped cream top -->
+  <ellipse cx='200' cy='82' rx='36' ry='18' fill='#FFFFFF'/>
+  <circle cx='200' cy='68' r='10' fill='#DC2626'/> <!-- Red cherry -->
+  <!-- Striped straw -->
+  <line x1='195' y1='35' x2='225' y2='190' stroke='#EF4444' stroke-width='6'/>
+  <line x1='195' y1='35' x2='225' y2='190' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='10,10'/>
+</svg>

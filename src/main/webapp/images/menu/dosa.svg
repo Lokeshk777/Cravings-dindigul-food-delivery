@@ -1,0 +1,13 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'>
+  <!-- Banana Leaf Base -->
+  <rect width='400' height='250' fill='#064E3B'/>
+  <ellipse cx='200' cy='135' rx='165' ry='85' fill='#15803D'/>
+  <line x1='35' y1='135' x2='365' y2='135' stroke='#166534' stroke-width='3'/>
+  <!-- Golden Rolled Dosa -->
+  <polygon points='90,140 280,75 295,150 100,165' fill='#F59E0B' stroke='#D97706' stroke-width='3'/>
+  <polygon points='110,135 260,85 270,145 118,155' fill='#FDE68A'/>
+  <!-- Chutney & Sambar bowls on leaf -->
+  <circle cx='295' cy='120' r='18' fill='#FEF3C7' stroke='#F59E0B' stroke-width='2'/> <!-- Coconut chutney -->
+  <circle cx='325' cy='155' r='16' fill='#DC2626' stroke='#B91C1C' stroke-width='2'/> <!-- Tomato chutney -->
+  <circle cx='115' cy='95' r='20' fill='#EA580C' stroke='#C2410C' stroke-width='2'/> <!-- Sambar -->
+</svg>

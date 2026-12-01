@@ -1,0 +1,13 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'>
+  <rect width='400' height='250' fill='#0F172A'/>
+  <!-- Platter -->
+  <ellipse cx='200' cy='135' rx='130' ry='65' fill='#1E293B' stroke='#475569' stroke-width='4'/>
+  <!-- Marinated fried fish slice (darne cut with center bone) -->
+  <ellipse cx='200' cy='135' rx='80' ry='38' fill='#991B1B' stroke='#7F1D1D' stroke-width='3'/>
+  <ellipse cx='200' cy='135' rx='65' ry='28' fill='#B91C1C'/>
+  <circle cx='200' cy='135' r='8' fill='#FEF2F2'/> <!-- Center spine bone -->
+  <!-- Crisp fried masala crust & onion rings -->
+  <ellipse cx='130' cy='135' rx='16' ry='12' fill='none' stroke='#F8FAFC' stroke-width='3'/>
+  <ellipse cx='270' cy='135' rx='18' ry='14' fill='#84CC16'/> <!-- Lemon wedge -->
+  <circle cx='180' cy='125' r='3' fill='#15803D'/><circle cx='220' cy='140' r='3' fill='#15803D'/>
+</svg>

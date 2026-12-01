@@ -1,0 +1,7 @@
+build/
+apache-tomcat-*/
+*.class
+*.war
+.settings/
+.classpath
+.project
